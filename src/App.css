@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1e88e5, #64b5f6);
+  color: #fff;
+  height: 100vh;
+}
+
+.app {
+  text-align: center;
+  padding: 30px;
+}
+
+h1 {
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+.clock {
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: 30px;
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  width: 250px;
+}
+
+button {
+  border: none;
+  border-radius: 5px;
+  padding: 10px 16px;
+  cursor: pointer;
+  color: rgb(184, 181, 181);
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.main-btn {
+  background-color: #2e7d32;
+}
+
+.reset-btn {
+  background-color: #d32f2f;
+}
+
+button[disabled] {
+  opacity: 0.6;
+}
+
+.result {
+  background-color: white;
+  color: black;
+  margin: 30px auto;
+  width: 320px;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.5s ease;
+}
+
+.result h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.message {
+  font-weight: bold;
+  margin: 10px 0;
+  font-size: 17px;
+}
+
+footer {
+  margin-top: 50px;
+  color: #e0e0e0;
+  font-size: 13px;
+}
+
+@keyframes fadeIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
